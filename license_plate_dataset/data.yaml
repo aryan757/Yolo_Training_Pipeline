@@ -1,0 +1,11 @@
+# YOLOv8 Dataset Configuration for License Plate Detection
+path: /Users/aryan/Desktop/moondream-variphi/Yolo_training_Pipeline/license_plate_dataset
+train: images/train
+val: images/val
+
+# Number of classes
+nc: 1
+
+# Class names
+names:
+  0: license_plate
